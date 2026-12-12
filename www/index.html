@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>FF VIP HACK MENU - TROLL EDITION</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        body {
+            background-color: #0b0f19;
+            background-image: radial-gradient(circle at 50% 50%, #1a233a 0%, #0b0f19 100%);
+            color: #fff;
+            font-family: 'Rajdhani', sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #1f2937, #111827);
+            border-bottom: 2px solid #ef4444;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 20px rgba(239, 68, 68, 0.4);
+        }
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 20px;
+            font-weight: 900;
+            color: #ef4444;
+            text-shadow: 0 0 10px rgba(239, 68, 68, 0.7);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .status-badge {
+            background: rgba(16, 185, 129, 0.2);
+            border: 1px solid #10b981;
+            color: #34d399;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            font-family: 'Orbitron', sans-serif;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        .container {
+            padding: 15px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .card {
+            background: rgba(17, 24, 39, 0.85);
+            border: 1px solid #374151;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(8px);
+        }
+        .card-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 14px;
+            color: #9ca3af;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .card-title i {
+            color: #ef4444;
+        }
+        .account-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(31, 41, 55, 0.6);
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px dashed #4b5563;
+        }
+        .avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            background: linear-gradient(45deg, #ef4444, #f59e0b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .info h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: #f3f4f6;
+        }
+        .info p {
+            font-size: 12px;
+            color: #9ca3af;
+        }
+        .toggle-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(55, 65, 81, 0.5);
+        }
+        .toggle-item:last-child {
+            border-bottom: none;
+        }
+        .toggle-info h4 {
+            font-size: 15px;
+            font-weight: 700;
+            color: #e5e7eb;
+        }
+        .toggle-info p {
+            font-size: 11px;
+            color: #9ca3af;
+        }
+        /* Switch UI */
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 26px;
+        }
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: #374151;
+            transition: .3s;
+            border-radius: 26px;
+        }
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 20px;
+            width: 20px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .3s;
+            border-radius: 50%;
+        }
+        input:checked + .slider {
+            background-color: #ef4444;
+            box-shadow: 0 0 10px rgba(239, 68, 68, 0.7);
+        }
+        input:checked + .slider:before {
+            transform: translateX(24px);
+        }
+        .btn-launch {
+            width: 100%;
+            background: linear-gradient(135deg, #ef4444, #dc2626);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 16px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(239, 68, 68, 0.5);
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .btn-launch:active {
+            transform: scale(0.97);
+        }
+        /* Console Log Overlay */
+        #console-box {
+            background: #000;
+            border: 1px solid #10b981;
+            border-radius: 8px;
+            padding: 10px;
+            font-family: monospace;
+            font-size: 11px;
+            color: #34d399;
+            height: 120px;
+            overflow-y: auto;
+            margin-top: 10px;
+        }
+        /* Floating Hack Button */
+        #float-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: #ef4444;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+            box-shadow: 0 4px 20px rgba(239, 68, 68, 0.8);
+            cursor: pointer;
+            z-index: 999;
+            border: 2px solid #fff;
+            animation: bounce 1.5s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        /* Modal Popup */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .modal-content {
+            background: #111827;
+            border: 2px solid #ef4444;
+            padding: 20px;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+        .modal-content h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: #ef4444;
+            margin-bottom: 10px;
+        }
+        .modal-content p {
+            color: #d1d5db;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .modal-btn {
+            background: #10b981;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            font-family: 'Orbitron', sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <i class="fa-solid fa-skull"></i> FF HACK V9.9
+        </div>
+        <div class="status-badge" id="status-text">SYSTEM READY</div>
+    </div>
+
+    <div class="container">
+        <!-- Account Card -->
+        <div class="card">
+            <div class="card-title"><i class="fa-solid fa-user-secret"></i> Thông Tin Tài Khoản</div>
+            <div class="account-box">
+                <div class="avatar"><i class="fa-solid fa-ghost"></i></div>
+                <div class="info">
+                    <h3 id="display-name">ProGamer_99</h3>
+                    <p>UID: <span id="display-uid">839210492</span> | VIP: <span style="color:#f59e0b">MAX</span></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hack Features Menu -->
+        <div class="card">
+            <div class="card-title"><i class="fa-solid fa-sliders"></i> Bảng Điều Khiển Hack</div>
+            
+            <div class="toggle-item">
+                <div class="toggle-info">
+                    <h4>Aimbot Auto Headshot 100%</h4>
+                    <p>Tự động khóa đầu đối thủ khi ngắm</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="hack-aimbot" onchange="toggleHack('Aimbot Headshot')">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="toggle-item">
+                <div class="toggle-info">
+                    <h4>Wallhack ESP (Xuyên Tường)</h4>
+                    <p>Nhìn thấy địch qua mọi chướng ngại vật</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="hack-wall" onchange="toggleHack('Wallhack ESP')">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="toggle-item">
+                <div class="toggle-info">
+                    <h4>Diamond Hack (99,999 Kim Cương)</h4>
+                    <p>Tăng kim cương ảo vào tài khoản</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="hack-diamond" onchange="toggleHack('Diamond Injection')">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="toggle-item">
+                <div class="toggle-info">
+                    <h4>Speed Hack x5 (Chạy Siêu Tốc)</h4>
+                    <p>Di chuyển nhanh gấp 5 lần bình thường</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="hack-speed" onchange="toggleHack('Speed Boost x5')">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="toggle-item">
+                <div class="toggle-info">
+                    <h4>Antiban Bypass PRO</h4>
+                    <p>Giả lập mã hóa chống khóa nick Garena</p>
+                </div>
+                <label class="switch" checked>
+                    <input type="checkbox" checked disabled>
+                    <span class="slider" style="background-color: #10b981;"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Console Log -->
+        <div class="card">
+            <div class="card-title"><i class="fa-solid fa-terminal"></i> Nhật Ký Hệ Thống (Logs)</div>
+            <div id="console-box">
+                [00:01] Khởi tạo module hack thành công...<br>
+                [00:02] Đã kết nối proxy an toàn đến server Free Fire...<br>
+                [00:03] Sẵn sàng kích hoạt tính năng!
+            </div>
+        </div>
+
+        <button class="btn-launch" onclick="launchGame()">
+            <i class="fa-solid fa-rocket"></i> KHỞI ĐỘNG FREE FIRE NGAY
+        </button>
+    </div>
+
+    <!-- Floating Menu Button -->
+    <div id="float-btn" onclick="openModal()">
+        <i class="fa-solid fa-fire"></i>
+    </div>
+
+    <!-- Modal Success -->
+    <div class="modal" id="troll-modal">
+        <div class="modal-content">
+            <h2><i class="fa-solid fa-triangle-exclamation"></i> THÔNG BÁO TROLL!</h2>
+            <p id="modal-msg">Bro vừa kích hoạt hack thành công! Đem ngay app này ra lừa bạn bè xem chúng nó có hết hồn không nào! 😎🔥</p>
+            <button class="modal-btn" onclick="closeModal()">ĐÃ HIỂU, LÊN ĐƯỜNG THÔI!</button>
+        </div>
+    </div>
+
+    <script>
+        function logMsg(text) {
+            const box = document.getElementById('console-box');
+            const time = new Date().toLocaleTimeString();
+            box.innerHTML += `[${time}] ${text}<br>`;
+            box.scrollTop = box.scrollHeight;
+        }
+
+        function toggleHack(name) {
+            const checkbox = event.target;
+            if (checkbox.checked) {
+                logMsg(`Đã bật [${name}] thành công!`);
+                playBeep(600, 100);
+            } else {
+                logMsg(`Đã tắt [${name}].`);
+                playBeep(300, 100);
+            }
+        }
+
+        function launchGame() {
+            logMsg("Đang tiêm mã độc vào bộ nhớ trò chơi...");
+            document.getElementById('status-text').innerText = "IN-GAME HACK ACTIVE";
+            document.getElementById('status-text').style.color = "#ef4444";
+            document.getElementById('status-text').style.borderColor = "#ef4444";
+            
+            setTimeout(() => {
+                document.getElementById('troll-modal').style.display = 'flex';
+            }, 1000);
+        }
+
+        function openModal() {
+            document.getElementById('troll-modal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('troll-modal').style.display = 'none';
+        }
+
+        // Web Audio API for sound effect
+        function playBeep(freq, duration) {
+            try {
+                const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                const oscillator = audioCtx.createOscillator();
+                const gainNode = audioCtx.createGain();
+                oscillator.type = 'sine';
+                oscillator.frequency.value = freq;
+                gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+                oscillator.connect(gainNode);
+                gainNode.connect(audioCtx.destination);
+                oscillator.start();
+                setTimeout(() => { oscillator.stop(); }, duration);
+            } catch (e) {}
+        }
+    </script>
+</body>
+</html>
